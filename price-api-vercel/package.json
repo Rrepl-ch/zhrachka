@@ -1,0 +1,13 @@
+{
+  "name": "zhrachka-price-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless Price API for the Zhrachka Android app (deployable on Vercel).",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@vercel/node": "^5.0.0",
+    "typescript": "^5.6.0"
+  }
+}
